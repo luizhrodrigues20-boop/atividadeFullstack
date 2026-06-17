@@ -1,3 +1,6 @@
 -projeto de controle de versões
 Responsável: Luiz Henrique
 Curso: Programador FullStack
+- Levantamento de requisitos
+- Desenvolvimento
+- Testes
