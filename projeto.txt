@@ -1,1 +1,3 @@
 -projeto de controle de versões
+Responsável: Luiz Henrique
+Curso: Programador FullStack
